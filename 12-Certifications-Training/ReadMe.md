@@ -1,30 +1,69 @@
+
 # 🏅 Certifications & Professional Training
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Professional%20Development-Networking%20%26%20Cybersecurity-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CCNA%20Training-Completed-success?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco%20CCNA%20Exam-Pending-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cisco%20CCNA-200--301%20Passed-049fd9?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Professional%20Training-Completed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Field-Networking%20%26%20Cybersecurity-blue?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <i>A collection of my professional training, completed courses, certifications, and ongoing technical development in Computer Networking and Cybersecurity.</i>
+  <i>A collection of my professional certifications, technical training, completed courses, and continuous learning achievements in Computer Networking and Cybersecurity.</i>
 </p>
 
 ---
 
 ## 👨‍💻 Overview
 
-This section showcases my professional learning journey and technical development in **Computer Networking, Cisco Technologies, and Cybersecurity**.
+Welcome to my **Certifications & Professional Training** section.
 
-I believe in continuous learning and practical skill development through recognized training programs, technical courses, hands-on labs, and professional certifications.
+This repository documents my professional learning journey and technical achievements in **Computer Networking, Cisco Technologies, and Cybersecurity**.
 
-My objective is to strengthen my technical foundation and develop industry-relevant skills for a career in **Network Engineering and Cybersecurity**.
+My learning approach combines industry-recognized certifications, professional training, technical courses, and hands-on practical experience.
+
+My goal is to continuously strengthen my technical expertise and develop industry-relevant skills for a career in **Network Engineering, Network Security, and Security Operations (SOC)**.
 
 ---
 
-## 🎓 01. Professional Training
+## 🏆 01. Official Professional Certification
 
-### Cisco CCNA Training
+### Cisco Certified Network Associate (CCNA 200-301)
+
+<p>
+  <img src="https://img.shields.io/badge/Certification-Cisco%20CCNA-049fd9?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Exam-200--301-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Passed-success?style=flat-square" />
+</p>
+
+| Details | Information |
+|---|---|
+| Certification | Cisco Certified Network Associate (CCNA) |
+| Certification Authority | Cisco |
+| Exam Code | 200-301 |
+| Achievement | November 2026 |
+| Status | Successfully Passed |
+
+I have successfully passed the official **Cisco CCNA 200-301 certification examination**.
+
+This certification validates my foundational knowledge and technical understanding of modern networking technologies, including network access, IP connectivity, IP services, security fundamentals, and network automation.
+
+Successfully achieving this certification marks an important milestone in my professional journey toward Network Engineering and Cybersecurity.
+
+**Official Cisco Certification Credential:**
+
+<p align="center">
+  <img src="./Cisco-CCNA-Official/CCNA-Certification.png" alt="Official Cisco CCNA 200-301 Certification" width="700" />
+</p>
+
+<p align="center">
+  <i>Official Cisco certification credential.</i>
+</p>
+
+---
+
+## 🎓 02. Professional Training
+
+### Cisco CCNA Training — Corvit Systems
 
 <p>
   <img src="https://img.shields.io/badge/Institution-Corvit%20Systems-049fd9?style=flat-square&logo=cisco&logoColor=white" />
@@ -32,17 +71,22 @@ My objective is to strengthen my technical foundation and develop industry-relev
   <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
 </p>
 
-**Training Provider:** Corvit Systems  
-**Location:** Rawalpindi, Pakistan  
-**Program:** Cisco Certified Network Associate (CCNA) Training  
-**Status:** Training Successfully Completed
+| Details | Information |
+|---|---|
+| Training Provider | Corvit Systems |
+| Location | Rawalpindi, Pakistan |
+| Program | Cisco CCNA 200-301 Training |
+| Issue Date | April 2026 |
+| Status | Successfully Completed |
 
 **Key Learning Areas:**
+
 - Networking Fundamentals
 - OSI and TCP/IP Models
 - IPv4 Addressing and Subnetting
 - Routing and Switching
 - VLANs and Trunking
+- Inter-VLAN Routing
 - Network Configuration
 - Network Troubleshooting
 - Cisco Networking Technologies
@@ -50,12 +94,12 @@ My objective is to strengthen my technical foundation and develop industry-relev
 **Training Certificate:**
 
 <p align="center">
-  <img src="CCNA-Training\CCNA_Training.jpg" alt="Corvit Systems Rawalpindi CCNA Training Certificate" width="700" />
+  <img src="./CCNA-Training/CCNA_Training.jpg" alt="Corvit Systems CCNA Training Certificate" width="700" />
 </p>
 
 ---
 
-## 📜 02. Completed Certifications & Courses
+## 📜 03. Completed Certifications & Courses
 
 ### Cisco Networking Academy — Networking Basics
 
@@ -64,12 +108,15 @@ My objective is to strengthen my technical foundation and develop industry-relev
   <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
 </p>
 
-**Issuing Organization:** Cisco Networking Academy  
-**Course:** Networking Basics  
-**Completion Date:** 14 February 2026  
-**Status:** Successfully Completed
+| Details | Information |
+|---|---|
+| Issuing Organization | Cisco Networking Academy |
+| Course | Networking Basics |
+| Completion Date | 14 February 2026 |
+| Status | Successfully Completed |
 
 **Key Learning Areas:**
+
 - Introduction to Computer Networks
 - Network Components and Devices
 - Network Communication
@@ -77,85 +124,101 @@ My objective is to strengthen my technical foundation and develop industry-relev
 - Basic Network Troubleshooting
 - Networking Concepts and Terminology
 
-**Certificate:**
+**Course Certificate:**
 
 <p align="center">
-  <img src="Awarded-by-CISCO\Networking_Basics.jpg" alt="Cisco Networking Academy Networking Basics Certificate" width="700" />
+  <img src="./Awarded-by-CISCO/Networking_Basics.jpg" alt="Cisco Networking Academy Networking Basics Certificate" width="700" />
 </p>
 
 ---
 
-## 🚀 03. Official Professional Certification
+## 🚀 04. Upcoming Certifications & Learning Roadmap
 
-### Cisco Certified Network Associate (CCNA 200-301)
+My next professional development goals focus on expanding my knowledge of Cybersecurity, Security Operations, and Threat Detection.
 
-<p>
-  <img src="https://img.shields.io/badge/Certification-Cisco%20CCNA-049fd9?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Exam-200--301-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Exam%20Pending-orange?style=flat-square" />
-</p>
-
-**Certification Authority:** Cisco  
-**Certification:** Cisco Certified Network Associate (CCNA)  
-**Exam Code:** 200-301  
-**Status:** Official Certification Exam Pending
-
-I have completed my CCNA training at Corvit Systems, Rawalpindi, and am preparing to attempt the official Cisco CCNA 200-301 certification examination.
-
-**Official Cisco Certification Credential:**
-
-<p align="center">
-  <img src="./Cisco-CCNA-Official/CCNA-Certification.png" alt="Official Cisco CCNA Certification — To Be Added After Passing the Exam" width="700" />
-</p>
-
-<sub>Note: The official Cisco certification credential and certificate will be added here after successfully passing the CCNA 200-301 examination.</sub>
-
----
-
-## 📚 04. Additional Certifications & Training
-
-This section will be updated as I complete additional professional courses, technical training programs, and industry-recognized certifications.
-
-| Certification / Training | Organization | Status |
+| Certification | Organization | Status |
 |---|---|---|
-| Additional Networking Courses | To be updated | Upcoming |
-| Network Security Training | To be updated | Planned |
-| Cybersecurity Training | To be updated | Planned |
-| SOC Analyst Training | To be updated | Planned |
+| CompTIA Security+ | CompTIA | Planned |
+| Blue Team Level 1 (BTL1) | Security Blue Team | Planned |
+| Microsoft SC-200 | Microsoft | Planned |
 
 ---
 
 ## 🎯 05. Professional Development Goals
 
-My ongoing learning objectives include:
+I am continuously working to strengthen my technical knowledge in the following areas:
 
-- Advanced Networking and Routing Technologies
-- Network Security and Infrastructure Protection
-- Linux System Administration
+**Networking & Infrastructure**
+- Advanced Routing and Switching
+- Network Architecture
+- Network Security
+- Infrastructure Protection
+- Network Troubleshooting
+
+**Cybersecurity & Blue Team**
 - Security Operations Center (SOC)
-- SIEM and Security Monitoring
-- Incident Detection and Response
+- Security Information and Event Management (SIEM)
+- Security Monitoring and Log Analysis
+- Threat Detection and Analysis
+- Incident Response and Handling
+- Endpoint Security
+
+**Technical Skills**
+- Linux System Administration
 - Python-Based Network Automation
+- Security Tools and Technologies
 
 ---
 
-## 🔗 06. Practical Experience
+## 💻 06. Practical Experience
 
-Alongside formal training and certifications, I document my practical networking experience through hands-on labs and technical assignments.
+Alongside formal certifications and professional training, I develop my technical skills through hands-on labs, networking assignments, and practical projects.
 
-**CCNA Networking Internship — TechBiz Academy**
+### CCNA Networking Internship — TechBiz Security
 
-Explore my practical networking assignments, weekly labs, Cisco Packet Tracer topologies, and technical documentation:
+My internship focuses on practical networking concepts, Cisco technologies, and network configuration using Cisco Packet Tracer.
 
-🔗 [View CCNA Networking Internship Repository](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship)
+**Practical Areas:**
+
+- Cisco Packet Tracer Lab Development
+- Network Topology Design
+- IPv4 Addressing and VLSM
+- VLANs and Trunking
+- Spanning Tree Protocol (STP)
+- EtherChannel Configuration
+- Static and Default Routing
+- OSPFv2 Configuration
+- Network Troubleshooting
+- Technical Documentation
+
+**Explore My Internship Projects:**
+
+<p align="center">
+  <a href="https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship">
+    <img src="https://img.shields.io/badge/Explore-CCNA%20Internship%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 📌 07. Verification & Authenticity
 
-All certificates and training documents displayed in this repository are intended to represent my actual learning achievements.
+All certifications and training documents displayed in this repository represent my actual learning achievements.
 
-Official certification credentials and verification links will be included where available.
+- Official Cisco certification credentials are displayed where available.
+- Professional training certificates are included for reference.
+- Completed courses are documented with their issuing organizations and completion dates.
+- Additional certifications will be added as I achieve them.
+
+---
+
+## 🔗 08. Professional Profiles
+
+<p align="center">
+  <a href="https://github.com/tahirmehdi001-cyberexpert">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
