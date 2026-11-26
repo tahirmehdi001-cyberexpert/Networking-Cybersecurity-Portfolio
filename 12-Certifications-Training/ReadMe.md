@@ -52,7 +52,7 @@ Successfully achieving this certification marks an important milestone in my pro
 **Official Cisco Certification Credential:**
 
 <p align="center">
-  <img src="./Cisco-CCNA-Official/CCNA-Certification.png" alt="Official Cisco CCNA 200-301 Certification" width="700" />
+  <img src="Awarded-by-CISCO\cisco-certified-network-associate.jpg" alt="Official Cisco CCNA 200-301 Certification" width="700" />
 </p>
 
 <p align="center">
